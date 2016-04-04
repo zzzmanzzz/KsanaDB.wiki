@@ -9,7 +9,47 @@ URL : http:<hostname>:<port>/api/v1/query
 * 400 for input error
 * 500 for system error
 
-## JSON format example
+## Response JSON format example
+
+    {  
+    "Name":"wyatt_test",
+    "Start":1389024000000,
+    "End":1389096010500,
+    "Filter":[  
+
+    ],
+    "AggregateFunction":"sum",
+    "TimeRange":1,
+    "TimeUnit":"h",
+    "GroupBy": ,
+    "Group":[  
+        {  
+            "Tags":{  
+
+            },
+            "Values":[  
+                [  
+                    1389081600000,
+                    162000
+                ],
+                [  
+                    1389085200000,
+                    162000
+                ],
+                [  
+                    1389088800000,
+                    162000
+                ],
+                [  
+                        1389092400000,
+                        162000
+                    ]
+                ]
+            }
+        ]
+    }
+
+
 
 
 ## Description
@@ -19,7 +59,7 @@ URL : http:<hostname>:<port>/api/v1/query
 * ***aggregator*** Aggregating data in specific time range and function, count, max, min and sum are supported, so far.(required field)
 * ***tags*** Filtering data with the specific tag and value pair
 
-## JSON format example
+### Request JSON format example
 
     {
         "startabsolute":1389024000000,
