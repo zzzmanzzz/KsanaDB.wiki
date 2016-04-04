@@ -5,10 +5,12 @@ KsanaDB is a time series database powered by redis and Go language.
 Make sure you had installed redis >= 3.0
 and started
 
+'''
 go get github.com/zzzmanzzz/KsanaDB
 cp gopath/src/github.com/zzzmanzzz/KsanaDB/KsanaDB.conf gopath/bin/ 
 cd /install/path/bin/
 ./KsanaDB
+'''
 
 ## Config
 open KsanaDB.conf
