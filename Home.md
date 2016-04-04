@@ -1,3 +1,19 @@
 # Welcome to the KsanaDB wiki!
 KsanaDB is a time series database powered by redis and Go language.
-This project is still under development, I will try it to become more stable and powerful.
+
+##Install
+Make sure you had installed redis >= 3.0
+and started
+
+go get github.com/zzzmanzzz/KsanaDB
+cp gopath/src/github.com/zzzmanzzz/KsanaDB/KsanaDB.conf gopath/bin/ 
+cd /install/path/bin/
+./KsanaDB
+
+## Config
+open KsanaDB.conf
+''' yaml
+RedisServer: 127.0.0.1 # redis server                                                                                                     
+RedisPort: 6379        # redis port                                                                                                    
+KsanaDBPort: 13000     # KsanaDB web service port
+'''
