@@ -14,43 +14,85 @@ URL : http:<hostname>:<port>/api/v1/query
     {  
     "Name":"wyatt_test",
     "Start":1389024000000,
-    "End":1389096010500,
+    "End":1389038410500,
     "Filter":[  
-
+        "speed\t11",
+        "type\ttp0"
     ],
     "AggregateFunction":"sum",
     "TimeRange":1,
     "TimeUnit":"h",
-    "GroupBy": ,
+    "GroupBy":[  
+        "host",
+        "type",
+        "speed"
+    ],
     "Group":[  
         {  
             "Tags":{  
-
+                "host":"server4",
+                "speed":"11",
+                "type":"tp0"
             },
             "Values":[  
                 [  
-                    1389081600000,
-                    162000
+                    1389024000000,
+                    28
                 ],
                 [  
-                    1389085200000,
-                    162000
+                    1389027600000,
+                    28
                 ],
                 [  
-                    1389088800000,
-                    162000
-                ],
-                [  
-                        1389092400000,
-                        162000
-                    ]
+                    1389031200000,
+                    28
                 ]
-            }
-        ]
+            ]
+        },
+        {  
+            "Tags":{  
+                "host":"server7",
+                "speed":"11",
+                "type":"tp0"
+            },
+            "Values":[  
+                [  
+                    1389024000000,
+                    63
+                ],
+                [  
+                    1389027600000,
+                    56
+                ],
+                [  
+                    1389031200000,
+                    70
+                ]
+            ]
+        },
+        {  
+            "Tags":{  
+                "host":"server3",
+                "speed":"11",
+                "type":"tp0"
+            },
+            "Values":[  
+                [  
+                    1389024000000,
+                    18
+                ],
+                [  
+                    1389027600000,
+                    12
+                ],
+                [  
+                    1389031200000,
+                    18
+                ]
+            ]
+          }
+      ]
     }
-
-
-
 
 ## Description
 * ***startabsolute***, ***endabsolute*** are the query time range, in UTC, millisecond.
