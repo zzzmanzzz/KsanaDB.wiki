@@ -20,3 +20,4 @@ open KsanaDB.conf
 #Documentation
 ## RESTful API
 * [Add data points](https://github.com/zzzmanzzz/KsanaDB/wiki/Add-Datapoint)
+* [Query metric](https://github.com/zzzmanzzz/KsanaDB/wiki/Query-Metric)
