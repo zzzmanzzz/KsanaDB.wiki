@@ -18,6 +18,5 @@ open KsanaDB.conf
     KsanaDBPort: 13000     # KsanaDB web service port
 
 #Documentation
-## API
-### Add data point
-[link](https://github.com/zzzmanzzz/KsanaDB/wiki/Add-Datapoint)
+## RESTful API
+* [Add data points](https://github.com/zzzmanzzz/KsanaDB/wiki/Add-Datapoint)
