@@ -13,8 +13,8 @@ and started
 ## Config
 open KsanaDB.conf
 
-    RedisServer: 127.0.0.1 # redis server                                                                                                     
-    RedisPort: 6379        # redis port                                                                                                    
+    RedisServer: 127.0.0.1 # redis server
+    RedisPort: 6379        # redis port
     KsanaDBPort: 13000     # KsanaDB web service port
 
 #Documentation
