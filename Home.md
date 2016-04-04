@@ -7,7 +7,7 @@ and started
 
     go get github.com/zzzmanzzz/KsanaDB
     cp gopath/src/github.com/zzzmanzzz/KsanaDB/KsanaDB.conf gopath/bin/ 
-    cd /install/path/bin/
+    cd gopath/bin/
     ./KsanaDB
 
 ## Config
