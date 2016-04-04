@@ -1,9 +1,12 @@
 #Add datapoint
+Insert data to database 
 
 ## RESTful API
-    
+Method : POST
+URL : http:<hostname>:<port>/api/v1/datapoints    
 
 ## JSON format example
+### Batch
 
     [  
      {  
@@ -52,3 +55,17 @@
        }
     ]
      
+### Single
+
+    [  
+        {  
+            "name":"wyatt_test",
+            "timestamp":1459755652203,
+            "value":1,
+            "tags":{  
+                "host":"server1",
+                "speed":"10",
+                "type":"tp3"
+            }
+        }
+    ]
