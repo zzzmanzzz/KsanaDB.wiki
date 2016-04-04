@@ -1,8 +1,9 @@
 Query data 
 
 ## RESTful API
-Method : POST
-URL : http:<hostname>:<port>/api/v1/query   
+* Method : POST
+* URL : http://hostname:port/api/v1/query
+* Post key name : data   
 
 ## Response
 * 200 if no error
