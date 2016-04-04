@@ -1,4 +1,4 @@
-#Add datapoint
+
 Insert data to database 
 
 ## RESTful API
