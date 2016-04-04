@@ -3,7 +3,7 @@ Insert data to database
 
 ## RESTful API
 * Method : POST
-* URL : http:<hostname>:<port>/api/v1/datapoints
+* URL : http://<hostname>:<port>/api/v1/datapoints
 * Post key name : data    
 
 ## Response
