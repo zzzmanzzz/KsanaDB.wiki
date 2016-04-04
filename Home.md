@@ -17,5 +17,7 @@ open KsanaDB.conf
     RedisPort: 6379        # redis port                                                                                                    
     KsanaDBPort: 13000     # KsanaDB web service port
 
-## Add data point
+#Documentation
+## API
+### Add data point
 [link](https://github.com/zzzmanzzz/KsanaDB/wiki/Add-Datapoint)
