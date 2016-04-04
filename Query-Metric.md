@@ -9,10 +9,15 @@ URL : http:<hostname>:<port>/api/v1/query
 * 400 for input error
 * 500 for system error
 
+## JSON format example
+
+
 ## Description
-* ***name*** means the metric name, the value should unique and can't not content <tab>, value could be int or float.
-* ***timestamp*** is UTC timestamp in millisecond
-* ***tags*** the key and value should not contain <tab>, all <tab> character will be trimmed. 
+* ***startabsolute***, ***endabsolute*** are the query time range, in UTC, millisecond.
+* ***name*** Metric name (required field)
+* ***groupby*** Grouping by the values combination under the tags 
+* ***aggregator*** Aggregating data in specific time range and function, count, max, min and sum are supported, so far.(required field)
+* ***tags*** Filtering data with the specific tag and value pair
 
 ## JSON format example
 
