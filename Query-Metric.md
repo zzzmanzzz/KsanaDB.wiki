@@ -11,7 +11,7 @@ Query data
 * 500 for system error
 
 ## Description
-* ***startabsolute***, ***endabsolute*** are the query time range, in UTC, millisecond.
+* ***startabsolute***, ***endabsolute*** (required field) are the query time range, in UTC, millisecond.
 * ***name*** (required field) Metric name 
 * ***groupby*** Grouping by the values combination under the tags 
 * ***aggregator*** (required field) Aggregating data in specific time range and function, count, max, min and sum are supported, so far. Please see [aggregation](https://github.com/zzzmanzzz/KsanaDB/wiki/Aggregation) for detail.
