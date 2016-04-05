@@ -17,8 +17,8 @@ Query data
     "Start":1389024000000,
     "End":1389038410500,
     "Filter":[  
-        "speed\t11",
-        "type\ttp0"
+        "speed":"11",
+        "type":"tp0"
     ],
     "AggregateFunction":"sum",
     "TimeRange":1,
