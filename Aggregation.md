@@ -4,7 +4,7 @@
 
 ## Functions
 
-    * sum 
-    * max
-    * min
-    * count
+   * sum 
+   * max
+   * min
+   * count
