@@ -12,10 +12,9 @@ Query data
 
 ## Description
 * ***startabsolute***, ***endabsolute*** are the query time range, in UTC, millisecond.
-* ***aggregatior*** please see [aggregation](https://github.com/zzzmanzzz/KsanaDB/wiki/Aggregation)
-* ***name*** Metric name (required field)
+* ***name*** (required field) Metric name 
 * ***groupby*** Grouping by the values combination under the tags 
-* ***aggregator*** Aggregating data in specific time range and function, count, max, min and sum are supported, so far.(required field)
+* ***aggregator*** (required field) Aggregating data in specific time range and function, count, max, min and sum are supported, so far. Please see [aggregation](https://github.com/zzzmanzzz/KsanaDB/wiki/Aggregation) for detail.
 * ***tags*** Filtering data with the specific tag and value pair
 
 ### Request JSON format example
