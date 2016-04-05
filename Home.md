@@ -22,3 +22,4 @@ open KsanaDB.conf
 * [Add data points](https://github.com/zzzmanzzz/KsanaDB/wiki/Add-Datapoint)
 * [Query metric](https://github.com/zzzmanzzz/KsanaDB/wiki/Query-Metric)
 * [Get metric](https://github.com/zzzmanzzz/KsanaDB/wiki/Get-metric)
+* [Delete metric](https://github.com/zzzmanzzz/KsanaDB/wiki/Delete-Metric)
