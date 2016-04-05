@@ -97,6 +97,7 @@ Query data
 
 ## Description
 * ***startabsolute***, ***endabsolute*** are the query time range, in UTC, millisecond.
+* ***Aggregation*** please see [aggregation](https://github.com/zzzmanzzz/KsanaDB/wiki/Aggregation)
 * ***name*** Metric name (required field)
 * ***groupby*** Grouping by the values combination under the tags 
 * ***aggregator*** Aggregating data in specific time range and function, count, max, min and sum are supported, so far.(required field)
