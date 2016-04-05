@@ -24,3 +24,4 @@ open KsanaDB.conf
 * [Get metric](https://github.com/zzzmanzzz/KsanaDB/wiki/Get-metric)
 * [Delete metric](https://github.com/zzzmanzzz/KsanaDB/wiki/Delete-Metric)
 * [Get tag value](https://github.com/zzzmanzzz/KsanaDB/wiki/Get-tag-value)
+* [Get metric tags](https://github.com/zzzmanzzz/KsanaDB/wiki/Get-Metric-Tags)
