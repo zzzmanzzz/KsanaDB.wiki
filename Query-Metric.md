@@ -21,8 +21,12 @@ Query data
 
     {
         "startabsolute":1389024000000,
-        "endabsolute":1389096010500,
+        "endabsolute":1389038410500,
         "metric":{
+            "tags":{
+                "type":"tp0",
+                "speed":"11"
+            },
             "groupby":[
                 "host",
                 "type",
@@ -31,16 +35,12 @@ Query data
             "aggregator":{
                 "name":"sum",
                 "sampling":{
-                    "unit":"h",
-                    "value":1
+                "unit":"h",
+                "value":1
                 }
             },
-            "tags":{
-                "type":"tp0",
-                "speed":"11"
-            },
             "name":"wyatt_test"
-         }
+        }
     }
 
 ## Response JSON format example
