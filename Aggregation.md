@@ -15,6 +15,8 @@
 
 ## Functions
 ### Time range aggreation
+
+In these functions, the timeRange field is required
    * sum 
    * max
    * min
@@ -23,6 +25,8 @@
    * std
       * return < 0 if no std value(i.e only single value input)
 
-### Non time range aggreation
+### Non time range aggression
+
+In these functions, the timeRange field is ignored
    * raw
       * return raw data only
