@@ -21,6 +21,7 @@ open KsanaDB.conf
 ## RESTful API
 * [Add data points](https://github.com/zzzmanzzz/KsanaDB/wiki/Add-Datapoint)
 * [Query metric](https://github.com/zzzmanzzz/KsanaDB/wiki/Query-Metric)
+   * [Aggregation](https://github.com/zzzmanzzz/KsanaDB/wiki/Aggregation)
 * [Get metric](https://github.com/zzzmanzzz/KsanaDB/wiki/Get-metric)
 * [Delete metric](https://github.com/zzzmanzzz/KsanaDB/wiki/Delete-Metric)
 * [Get tag value](https://github.com/zzzmanzzz/KsanaDB/wiki/Get-tag-value)
