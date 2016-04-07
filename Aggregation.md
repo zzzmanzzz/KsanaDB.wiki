@@ -16,7 +16,7 @@
 ## Functions
 ### Time range aggreation
 
-In these functions, the timeRange field is required
+In these functions, the sampling field is required
    * sum 
    * max
    * min
@@ -27,6 +27,6 @@ In these functions, the timeRange field is required
 
 ### Non time range aggression
 
-In these functions, the timeRange field is ignored
+In these functions, the sampling field is ignored
    * raw
       * return raw data only
