@@ -14,7 +14,7 @@
       * y : year  
 
 ## Functions
-### Time raange aggreation
+### Time range aggreation
    * sum 
    * max
    * min
