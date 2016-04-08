@@ -12,7 +12,7 @@ Insert data to database
 * 500 for system error
 
 ## Description
-* ***name*** means the metric name, the value should unique and can't not content <tab>, value could be int or float.
+* ***name*** means the metric name, the value should be unique and can't content tab, the value could be int or float.
 * ***timestamp*** is UTC timestamp in millisecond
 * ***tags*** the key and value should not contain <tab>, all <tab> character will be trimmed. 
 
