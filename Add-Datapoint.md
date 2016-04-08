@@ -12,12 +12,31 @@ Insert data to database
 * 500 for system error
 
 ## Description
-* ***name*** means the metric name, the value should be unique and can't content tab, the value could be int or float.
+### Single value input
+* ***name*** means the metric name, the value should be unique and can't content tab.
+* ***value*** the value could be int or float.
 * ***timestamp*** is UTC timestamp in millisecond
 * ***tags*** the key and value should not contain <tab>, all <tab> character will be trimmed. 
 
-## JSON format example
-### Batch
+#### JSON format example
+
+    [  
+        {  
+            "name":"wyatt_test",
+            "timestamp":1459755652203,
+            "value":1,
+            "tags":{  
+                "host":"server1",
+                "speed":"10",
+                "type":"tp3"
+            }
+        }
+    ]
+
+### Batch value input
+
+
+#### JSON format example
 
     [  
      {  
@@ -66,17 +85,3 @@ Insert data to database
        }
     ]
      
-### Single
-
-    [  
-        {  
-            "name":"wyatt_test",
-            "timestamp":1459755652203,
-            "value":1,
-            "tags":{  
-                "host":"server1",
-                "speed":"10",
-                "type":"tp3"
-            }
-        }
-    ]
