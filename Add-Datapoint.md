@@ -16,7 +16,7 @@ Insert data to database
 * ***name*** means the metric name, the value should be unique and can't content tab.
 * ***value*** the value could be int or float.
 * ***timestamp*** is UTC timestamp in millisecond
-* ***tags*** the key and value should not contain <tab>, all <tab> character will be trimmed. 
+* ***tags*** the key and value should not contain tab, all tab character will be trimmed. 
 
 #### JSON format example
 
