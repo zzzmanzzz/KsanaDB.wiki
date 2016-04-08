@@ -34,7 +34,7 @@ Insert data to database
     ]
 
 ### Batch value input
-* ***datapoints*** every datapoint in datapoint array contains two elements. The first one is timestamp and the second one is value. The data types are as the single value input.
+* ***datapoints*** every datapoint in datapoints array contains two elements. The first one is timestamp and the second one is value. The data types are as the single value input.
 
 #### JSON format example
 
