@@ -34,7 +34,7 @@ Insert data to database
     ]
 
 ### Batch value input
-
+* ***datapoints*** the datapoint contain two elements, the first one is timestamp, the second one is value. The data types are as the single value input.
 
 #### JSON format example
 
