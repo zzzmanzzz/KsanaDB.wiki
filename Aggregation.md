@@ -3,6 +3,7 @@
 ## Time range
 
 ## Sampling
+   In the output, the aggregated value will be assigned at the sampling start time.
    * time unit : time unit could be
       * ms : millisecond
       * s : second
@@ -13,6 +14,7 @@
       * M : month
       * y : year  
 
+
 ## Functions
 ### Time range aggreation
 
@@ -20,6 +22,8 @@ In these functions, the sampling field is required
    * sum 
    * max
    * min
+   * first
+   * last
    * count
    * avg
    * std
